@@ -1,0 +1,12 @@
+	{
+			"aliases": [
+				"WaveNum"
+			],
+			"objclass": "SpawnZombiesJitteredWaveActionProps",
+			"objdata": {
+				"AdditionalPlantfood": 0,
+				"Zombies": [
+				]
+			}
+		}
+	

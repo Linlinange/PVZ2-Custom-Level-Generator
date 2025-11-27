@@ -1,0 +1,72 @@
+{
+	"#comment": "Modern 1",
+	"objects": [
+		{
+		"objclass": "LevelDefinition",
+		"objdata": {
+			"Description": "Made By Bilibili@Linlinange",
+			"LevelNumber": 1,
+			"Loot": "RTID(DefaultLoot@LevelModules)",
+			"Modules": [
+				"RTID(DefaultSunDropper@LevelModules)",
+				"RTID(ZombiesDeadWinCon@LevelModules)",
+				"RTID(ModernMowers@LevelModules)",
+				"RTID(SeedBank@CurrentLevel)",
+				"RTID(DefaultZombieWinCondition@LevelModules)",
+				"RTID(NewWaves@CurrentLevel)"
+			],
+			"Name": "Level DIY",
+			"GridItemLevel": 1,
+			"ZombieLevel": 1,
+			"FixedPlantLevel": 1,
+			"DisablePlantBoosts": false,
+			"#c": "禁用金卡模式,true开,false关",
+			"StartingPlantfood": 0,
+			"StartingSun": 50,
+			"NormalPresentTable": "egypt_normal_01",
+			"ShinyPresentTable": "egypt_shiny_01",
+			"StageModule": "RTID(ModernStage@LevelModules)"
+			}
+		},
+		{
+		"aliases": [
+			"SeedBank"
+		],
+		"objclass": "SeedBankProperties",
+		"objdata": {
+			"SelectionMethod": "chooser",
+			"OverrideSeedSlotsCount": 7,
+			"PlantWhiteList": [
+				"lilypad",
+				"hotpotato",
+				"goldleaf",
+				"thymewarp"
+			]
+			}
+		},
+		{
+		"aliases": [
+			"NewWaves"
+		],
+		"objclass": "WaveManagerModuleProperties",
+		"objdata": {
+			"WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+			}
+		},
+		{
+			"aliases": [
+				"WaveManagerProps"
+			],
+			"objclass": "WaveManagerProperties",
+			"objdata": {
+				"FlagWaveInterval": 6,
+				"WaveCount": "Num_WaveCount",
+				"WaveSpendingPointIncrement": 100,
+				"WaveSpendingPoints": 100,
+				"Waves": [
+				]
+			}
+		}
+	],
+	"version": 1
+}

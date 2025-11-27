@@ -1,0 +1,15 @@
+
+	{
+			"aliases": [
+				"WaveNumGraveSpawnEventNum"
+				],
+			"objclass": "SpawnZombiesFromGridItemSpawnerProps",
+			"objdata": {
+				"AdditionalPlantfood": "0",
+				"GridTypes": [
+					],
+				"Zombies": [
+					]
+			}
+		}
+	

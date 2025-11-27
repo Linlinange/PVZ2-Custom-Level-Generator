@@ -1,0 +1,13 @@
+	{
+			"aliases": [
+				"WaveNumPortalsEventNum"
+			],
+			"objclass": "SpawnModernPortalsWaveActionProps",
+			"objdata": {
+				"PortalColumn": ColumnNum,
+				"PortalRow": RowNum,
+				"PortalType": "TypeString",
+				"SpawnEffectAnimID": "",
+				"SpawnSoundID": ""
+			}
+		}

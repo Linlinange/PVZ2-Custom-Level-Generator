@@ -1,0 +1,2 @@
+
+				"SpawnSoundID": "Play_Zomb_Egypt_TombRaiser_Grave_Rise"

@@ -1,0 +1,22 @@
+true	右键“场地”显示地图代码，显示“场地”的ID和obj_button_Set_Map的索引
+true	右键“出怪”显示每一波的僵尸实例ID（id_obj_zb_choose_PutDown）
+true	在屏幕上显示数值内容：
+			全局 总波数  num_wave_count
+			全局 事件总数  arr_num_all_event_count[波数]
+			全局 事件参数  arr2_num_event_argument0[波数,  事件序号]
+true	在屏幕上显示数值内容：
+			最后一个鼠标按键（mouse_lastbutton）
+true	在所有 obj_nowPage 实例下方显示自己的数值内容：
+			当前页数 num_now_{str_page_name}Page
+			总页数   num_all_{str_page_name}Page
+true1	删除僵尸时，在id_delete.log中记录：
+			被删除僵尸的信息
+			正在配置的僵尸信息
+true2	每步显示obj_zb_choose_PutPlace 激活的 僵尸实例ID（id_obj_zb_choose_PutDown）
+true3	每步显示obj_map_property 激活的 跳板实例ID（id_obj_pirate_plank）
+true3	每步显示obj_map_property 所设置的 初始潮水线（num_tide_start）
+true4	每步显示obj_event_set 步事件2里的 
+			当前波数（num_now_wave）、
+			当前事件序号[当前波数]（arr_num_now_event_count[num_now_wave]）、
+			和事件类型[当前波数,  当前事件序号[当前波数]]（arr2_num_event_type[num_now_wave, arr_num_now_event_count[num_now_wave]]）
+true5	每步显示obj_zb_choose_PutDown是否与鼠标碰撞（ collision_point(mouse_x,mouse_y,obj_zb_choose_PutDown,1,0) ）

@@ -1,0 +1,13 @@
+全局 总波数  num_wave_count
+全局 当前波数  num_now_wave
+
+全局 僵尸数量  num_zb_count[波数]
+全局 放置的僵尸实例  arr2_id_obj_zb_choose_PutDown[波数, 僵尸序号]
+
+全局 大招数量  arr_num_pf[波数]
+
+全局 事件总数  arr_num_all_event_count[波数]
+全局 当前事件序号  arr_num_now_event_count[波数]
+全局 当前选中的事件类型 num_event_now_type
+全局 事件类型  arr2_num_event_type[波数,  事件序号]
+全局 事件参数  arr2_num_event_argument0[波数,  事件序号]

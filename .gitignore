@@ -1,0 +1,16 @@
+# GameMaker 8 自动生成
+*.gb1
+*.log
+*.exe
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+
+# windows链接
+*.lnk
+
+# 自定义出怪生成器
+temp/
+*.tmp
+egypt1.json

@@ -1,0 +1,15 @@
+	{
+		"aliases": [
+		"WaveNumGravestoneEventNum"
+			],
+		"objclass": "SpawnGravestonesWaveActionProps",
+		"objdata": {
+			"GravestonePool": [
+				],
+			"SpawnPositionsPool": [
+				],
+			"SpawnEffectAnimID": "POPANIM_EFFECTS_TOMBSTONE_DARK_SPAWN_EFFECT",
+			"SpawnSoundID": "Play_Zomb_Egypt_TombRaiser_Grave_Rise"
+			}
+		}
+	

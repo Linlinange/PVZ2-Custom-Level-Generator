@@ -1,0 +1,66 @@
+所属波  num_now_wave
+总波数  num_wave_count
+事件序号  arr_num_all_event_count[波数]
+当前事件序号  arr_num_now_event_count[波数]
+事件类型 arr2_num_event_type[波数,  事件序号]
+
+以下是不同事件类型所需要的参数：
+无事件  NoEvent
+	NoneArgument
+
+风暴事件-沙尘暴  UnkownEventName
+	UnkownArgument
+
+风暴事件-暴风雪  UnkownEventName
+	UnkownArgument
+
+海盗登船事件  UnkownEventName
+	UnkownArgument
+
+(未来)小鬼雨事件  UnkownEventName
+	UnkownArgument
+
+(生成)墓碑事件  WaveNumGravestoneEventWaveNum
+	栅格ID+0.1  arr2_num_event_argument0[波数,  事件序号]
+	墓碑数量  ds_grid_get(栅格ID, 0, 1)
+	墓碑类型  ds_grid_get(栅格ID, 1, 墓碑数量)
+	X坐标  ds_grid_get(栅格ID, 2, 墓碑数量)
+	Y坐标  ds_grid_get(栅格ID, 3, 墓碑数量)
+	特效ID(即SpawnEffectAnimID)  默认值
+	音效ID(即SpawnSoundID)  默认值
+
+墓碑生成(僵尸)事件  WaveNumGraveSpawnEventNum
+	栅格ID+0.1  arr2_num_event_argument0[波数,  事件序号]
+	大招数量  ds_grid_get(栅格ID, 0, 0)
+	墓碑数量  ds_grid_get(栅格ID, 0, 1)
+	僵尸数量  ds_grid_get(栅格ID, 0, 2)
+	墓碑类型  ds_grid_get(栅格ID, 1, 墓碑数量)
+	僵尸类型  ds_grid_get(栅格ID, 2, 僵尸数量)
+
+潮水变化事件  WaveNumTidalChangeEventNum
+	潮水线列数  arr2_num_event_argument0[波数,  事件序号]
+	潮水变化类型(11.6以上)  默认值
+
+退潮(生成僵尸)事件  UnkownEventName
+	UnkownArgument
+
+寒风(冻结植物)事件  UnkownEventName
+	UnkownArgument
+
+音乐事件  UnkownEventName
+	UnkownArgument
+
+恐龙事件  UnkownEventName
+	UnkownArgument
+
+裂缝事件  WaveNumPortalsEventNum
+	0.1表示栅格已创建
+	栅格ID+0.1  arr2_num_event_argument0[波数,  事件序号]
+	裂缝列数  ds_grid_get(栅格ID, 0, 0)
+	裂缝行数  ds_grid_get(栅格ID, 0, 1)
+	裂缝类型  ds_grid_get(栅格ID, 0, 2) (即世界ID)
+	特效ID(即SpawnEffectAnimID)  默认值
+	音效ID(即SpawnSoundID)  默认值
+
+(竞技场)瓷砖事件  UnkownEventName
+	UnkownArgument
